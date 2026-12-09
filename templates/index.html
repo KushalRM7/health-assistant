@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Assistant</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Healthcare Assistant</h1>
+        <p>Your Personal Health Information Assistant</p>
+    </header>
+
+    <main>
+        <h2>Welcome!</h2>
+        <p>How can we help you today?</p>
+
+        <div class="features">
+            <div class="card">
+                <h3>AI Health Chatbot</h3>
+                <p>Ask general health questions.</p>
+                <button onclick="showMessage('Chatbot')">
+                    Open Chatbot
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Symptom Checker</h3>
+                <p>Enter symptoms for general guidance.</p>
+                <button onclick="showMessage('Symptom Checker')">
+                    Check Symptoms
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Health Tips</h3>
+                <p>Learn healthy daily habits.</p>
+                <button onclick="showMessage('Health Tips')">
+                    View Tips
+                </button>
+            </div>
+        </div>
+
+        <p id="message"></p>
+        <p class="disclaimer">
+            This application provides general information,
+            not medical diagnosis or treatment.
+        </p>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+</html>
